@@ -1,0 +1,4 @@
+wget https://www.wordpress.org/latest.tar.gz
+tar -xvf latest.tar.gz
+cd wordpress
+cp wp-config-sample.php wp-config.php
